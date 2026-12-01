@@ -15,7 +15,7 @@ def conteo(texto: str, palabras_limpias: list) -> dict:
         tiene_letra = False
         for char in oracion:
             if char.isalpha():
-                tien_letra = True
+                tiene_letra = True
                 break
         if tiene_letra:
             oraciones += 1
