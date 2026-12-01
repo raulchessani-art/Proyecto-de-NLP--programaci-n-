@@ -38,8 +38,16 @@ def validar():
 
         with open(ruta, "r", encoding="utf-8") as archivo:
             texto = archivo.read()
+        
+        tiene_letras = False
+        for char in texto:
+            if char.isalpha():
+                tiene_letras = True
+                break
 
         if texto.strip() == "":
             print("Texto no admitido: el archivo está vacío.")
+        elif tiene_letras == False:
+            print("Texto no admitido: el archivo solo contiene números o símbolos.")
         else:
             return texto

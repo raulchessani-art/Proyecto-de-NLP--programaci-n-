@@ -5,7 +5,7 @@ def limpiar(texto:str) -> list:
     minusculas = texto.lower()
     signos = "!\"#$%&'()*+,-./:;<=>?@^_`{|}~¡¿[]"
     for signo in signos:
-        minusculas = minusculas.replace(signo,"")
+        minusculas = minusculas.replace(signo," ")
     palabras = minusculas.split()
     palabras_limpias = []
     for palabra in palabras:

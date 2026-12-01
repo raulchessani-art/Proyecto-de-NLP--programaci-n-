@@ -12,7 +12,12 @@ def conteo(texto: str, palabras_limpias: list) -> dict:
     texto_temp = texto_temp.split(".")
     oraciones = 0
     for oracion in texto_temp:
-        if oracion.strip() != "":
+        tiene_letra = False
+        for char in oracion:
+            if char.isalpha():
+                tien_letra = True
+                break
+        if tiene_letra:
             oraciones += 1
     if palabras > 0:
         division = round(cont / palabras, 2)
